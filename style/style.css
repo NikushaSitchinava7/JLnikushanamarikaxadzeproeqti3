@@ -1,0 +1,866 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+min-height: 100vh;
+overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+    width: 10px;
+    background-color: rgb(108, 110, 234);
+}
+body::-webkit-scrollbar-thumb {
+    width: 12px;
+    background-color: rgb(254, 254, 254);
+    border-radius: 2px;
+}
+
+
+
+.card{
+width: 90%;
+padding: 30px;
+height: auto;
+background-color: white;
+border: none;
+border-radius:10px;
+box-shadow: 0px 0px 10px rgb(38, 41, 67);
+position: relative;
+}
+h1{
+    color: #007bff;
+    font-size: 20px;
+}
+.btns{
+    padding-top: 5px;
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    button{
+        width: 30%;
+        border:1px solid #007bff ;
+        color:#007bff;
+        background-color: white;
+        height: 35px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s ease-in-out;
+            &:hover{
+            border:1px solid   #007bff;
+            color:white;
+            background-color: #007bff;
+            }
+    }
+}
+.cardconfirm {
+display: flex;
+justify-content: center;
+padding-top: 50%;
+align-items: center;
+gap: 20px;
+flex-direction: column;
+.cardbtns{
+    display: flex;
+    justify-content: center;
+
+}
+}
+.site-header {
+    width: 420px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    z-index: 2;
+}
+.detale-Container{
+    width: 50%;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #007bff;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.288);
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+.detale-Container > p{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.detale-Container > .desclamazi{
+font-size: 20px;
+overflow-y: auto;
+word-break: break-word;
+max-width: 482px;
+height: 117px;
+margin-top: 15px;
+margin-bottom: 15px;
+padding: 10px;
+}
+.desclamazi::-webkit-scrollbar {
+width: 10px;
+background-color: rgb(13, 15, 133);
+}
+.desclamazi::-webkit-scrollbar-thumb {
+width: 12px;
+background-color: rgb(254, 254, 254);
+border-radius: 2px;
+}
+.detale-Container > button{
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+    border: 1px solid white;
+    background: none;
+    color: white;
+    font-size: 17px;
+
+    &:hover{
+        background-color: white;
+        color: #007bff;
+        border: 1px solid white;
+    }
+  
+}
+.background{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index:3;
+}
+
+
+.search-section {
+    background: rgb(255, 255, 255);
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+.search-title h2 {
+    margin: 0 0 4px 0;
+    color: #2f3640;
+    font-size: 20px;
+}
+.search-title p {
+    margin: 0;
+    color: #57606f;
+    font-size: 13px;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 2px 4px 2px 12px;
+    border: 1.5px solid #dcdde1;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+.search-box:focus-within {
+    border-color: #007bff;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15);
+}
+.search-icon {
+    font-size: 14px;
+    margin-right: 8px;
+}
+.search-box input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    color: #2f3640;
+    outline: none;
+}
+.search-box input::placeholder {
+    color: #a4b0be;
+}
+#searchButton {
+    background-color: #1e3c72;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+#searchButton:hover {
+background-color: #2a5298;
+}
+
+
+.tripform-wrapper {
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+padding-top: 150px;
+    .tripform {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 540px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    }
+}
+
+.filter-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 15px auto;
+    padding: 30px;
+    background: #111827;
+    border: 1px solid #263247;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    box-sizing: border-box;
+    transition: 0.3s;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#TravelTypeFilter {
+    width: 50%;
+}
+#BudgetFilter {
+    width: 50%;
+}
+#TravelersFilter {
+    width: 50%;
+}
+#Sortfilter {
+width: 50%;
+}
+
+#notFound {
+    text-align: center;
+    font-size: 35px;
+    font-weight: 300;
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.filter-container:hover {
+    border-color: #344563;
+    box-shadow: 0 13px 28px rgba(0, 0, 0, 0.3);
+}
+.search-title {
+    margin-bottom: 12px;
+    margin-right: 25px;
+}
+.search-title h2 {
+    margin: 0 0 4px;
+    color: white;
+    font-size: 21px;
+}
+.search-title p {
+    margin: 0;
+    color: #8b98ab;
+    font-size: 13px;
+}
+.filter-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+
+.select1 {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #334155;
+    border-radius: 9px;
+    background: #1b2535;
+    color: white;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+.select1:hover {
+    border-color: #53627a;
+}
+.select1:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+
+.inp, .select1 {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid #dcdde1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #2f3640;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+}
+.inp{
+    margin-bottom: 5px;
+}
+.inpincorrect{
+    border: 1px solid red;
+}
+.selectincorrect{
+    border: 1px solid red;
+}
+.inp:focus, .select1:focus {
+    border-color: #007bff;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15);
+    outline: none;
+}
+.inp::placeholder {
+    color: #a4b0be;
+}
+
+
+
+.problem {
+position: fixed;
+font-size: 25px;
+top: 15px;
+padding: 15px 25px;
+border-radius: 50px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 10;
+background-color: rgb(250, 47, 47);
+color: rgb(255, 255, 255);
+box-shadow: 0px 0px 25px -1px rgb(255, 36, 36);
+font-size: 20px;
+transition: 0.3s;
+}
+.noproblem {
+top: -120px;
+background-color: rgba(250, 47, 47, 0);
+}
+
+
+
+.labeldiv {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #57606f;
+}
+.select1 {
+    cursor: pointer;
+    appearance: none;
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 16px;
+    padding-right: 40px;
+}
+#TravelTypeSelect {
+    width: 100%;
+}
+#AccommodationSelect {
+    width: 100%;
+}
+.btn1{
+    background-color: #007bff;
+    outline: none;
+    border: none;
+    width: 100%;
+    height: 40px;
+    color: white;
+    border-radius:10px;
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 15px;
+    transition: 0.2s ease-in-out;
+}
+.btn1:hover{
+        background-color: white;
+        border: 1px solid  #007bff;
+        color:  #007bff;
+    }
+#backgroundvideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: -1;
+}
+.video{
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    opacity: 50%;
+    filter: contrast(0.5) saturate(3);
+}
+.Search{
+    font-size: 18px;
+}
+.cardsbody {
+margin-top: 70px;
+width: 100%;
+min-height: 100vh;
+padding-top: 70px;
+border-top-left-radius: 25px;
+border-top-right-radius: 25px;
+background-color: white;
+position: relative;
+display: grid;
+grid-template-columns: repeat(4,1fr);
+gap: 20px;
+padding-top: 190px;
+padding-bottom: 50px;
+
+}
+.Fselect{
+    width: 160px;
+    height: 40px;
+    background-color:#007bff;
+    color: white;
+    border: none;
+    font-size: 19px;
+    border-radius: 8px;
+    margin-left: 20px;
+    margin-top: 10px;
+    outline: none;
+}
+.FilterDiv{
+    position: absolute;
+    right: 50%;
+    width: 100%;
+    transform: translateX(50%);
+}
+.Fselect1{
+    width: 190px;
+    height: 40px;
+    background-color:#007bff;
+    color: white;
+    border: none;
+    font-size: 19px;
+    border-radius: 8px;
+    margin-left: 20px;
+    margin-top: 10px;
+    outline: none;
+}
+.Staticbtn{
+    width: 200px;
+    border: 2px solid white;
+    background-color:transparent;
+    color: white;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 18px;
+    font-style: italic;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    z-index: 3;
+}  
+.Staticbtn:hover{
+    background-color: white;
+    color:hsla(211, 100%, 50%, 0.689);
+}  
+.staticsDiv{
+    background-color: blue;
+    display: flex;
+    gap:60px;
+    padding:30px;
+    border: none;
+    border-radius: 10px;
+    color: hsla(211, 100%, 50%, 0.689);
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 10px 20px rgb(184, 181, 181);
+    background-color: white;
+    position: absolute;
+    right: 20px;
+    top: 100px;
+    z-index: 3;
+}
+
+
+.select12{
+    p{
+      font-size: 20px;
+    }
+    h2{
+        font-size: 25px;
+    }
+}
+.staticcss{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.hide{
+    display: none;
+}
+.SearchBtn{
+        background-color: transparent;
+        color: #fff;
+        border: 2px solid white;   
+        padding: 10px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        border-radius: 10px;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        font-size: 18px;
+        font-style: italic;
+        cursor: pointer;
+        z-index: 2;
+        display: block;
+}
+.SearchBtn:hover{
+        background-color: white;
+        color:hsla(211, 100%, 50%, 0.689);
+} 
+
+.card{
+    position: relative;
+}
+.confirmAndCancelDiv{
+    width: 100%;
+    height: 90vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: white;
+     
+}
+.confirmAndCancelDiv > div{
+ width: 100%;
+ height: 90vh;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+}
+.cardbtns{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+@media(max-width:2560px) {
+       .card{
+            margin-left: 30px;
+       }
+       .SearchBtn{
+          display: none;
+       }
+}
+@media(max-width:1440px) {
+       .card{
+            margin-left: 25px;
+       }
+        .SearchBtn{
+          display: none;
+       }
+}
+@media(max-width:1024px) {
+     .cardsbody{
+       grid-template-columns: repeat(2,1fr);
+     }
+     .card{
+        margin-left: 25px;
+     }
+     .search-section{
+        top: 2px;
+        left: 3px;
+     }
+     .Fselect{
+        width: 20%;
+     }
+     .Fselect1{
+        width: 20%;
+     }
+    .SearchBtn{
+        display: none;
+    }
+
+    .detale-Container{
+    width: 70%;
+    }
+}
+@media(max-width:768px){
+    .Fselect{
+        width: 20%;
+        font-size: 18px;
+    }
+    .Fselect1{
+        width: 20%;
+        font-size: 18px;
+    }
+    
+    .FilterDiv{
+            display: flex;
+    }
+    .cardsbody{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .Staticbtn{
+        width: 140px;
+    }
+    .staticsDiv{
+        padding: 20px;
+        top: 80px;
+    }
+    .card{
+        margin-left: 22px;
+    }
+    .hideSearch{
+        display: none;
+    }
+    .search-section{
+        z-index: 4;
+        width: 90%;
+        top: 28%;
+        left:20%;
+    }
+    .SearchBtn{
+      display: block;
+    }
+}
+@media (max-width: 700px) {
+
+    .filter-container {
+        padding: 17px;
+    }
+
+    .filter-row {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .detale-Container{
+    width: 80%;
+    }
+}
+@media(max-width:600px){
+    .cardsbody {
+    padding-top: 290px;
+    }
+    
+    .FilterDiv{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        width: 94%;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5px;
+     }
+    .Fselect{       
+        width: 20%;
+        font-size: 18px;
+        margin: 0;
+     }
+     .Fselect1{
+        width:20%;
+       margin: 0;
+       font-size: 18px;
+     }
+    .cardsbody{
+       grid-template-columns: 1fr;
+     }
+     .card{
+        margin: 0;
+        margin-top: 40px;
+        width: 97%;
+        margin-left: 5px;
+     }
+     .tripform{
+        width: 80%;
+     }
+     .search-section{
+        z-index: 4;
+        width: 90%;
+        top: 28%;
+        left: 6%;
+     }
+    .select12 p{
+        font-size: 15px;
+     }
+    .select12 h2{
+        font-size: 18px;
+     }
+    .SearchBtn{
+      display: block;
+    }
+     
+    .filter-container {
+    flex-direction: column;
+    }
+    .select1 {
+    padding: 5px;
+    width: 90%;
+    }
+    #TravelTypeFilter {
+    width: 90%;
+    }
+    #BudgetFilter {
+    width: 90%;
+    }
+    #TravelersFilter {
+    width: 90%;
+    }
+    #Sortfilter {
+    width: 90%;
+    }
+    .search-section {
+    width: 72%;
+    }
+
+}
+@media(max-width:425px) {
+    .detale-Container{
+    width: 100%;
+    }
+
+     .cardsbody{
+       grid-template-columns: 1fr;
+     }
+     .card{
+        margin: 0;
+        margin-top: 40px;
+        width: 97%;
+        margin-left: 5px;
+     }
+     .FilterDiv{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        width: 94%;
+        justify-content: center;
+        align-items: center;
+        margin-top: 5px;
+     }
+    .Fselect{       
+        width: 40%;
+        font-size: 18px;
+        margin: 0;
+     }
+     .Fselect1{
+       width: 40%;
+       margin: 0;
+       font-size: 18px;
+     }
+     .hideSearch{
+        display: none;
+     }
+     .search-section{
+        z-index: 4;
+        width: 72%;
+        top: 28%;
+        left: 5%;
+     }
+     .select12 p{
+        font-size: 12px;
+     }
+     .select12 h2{
+        font-size: 15px;
+     }
+     .tripform{
+         width: 80%;
+     }
+    .SearchBtn{
+      display: block;
+    }
+     
+}
+@media(max-width:375px) {
+    .tripform{
+        width: 80%;
+    }
+    .search-section{
+        width: 72%;
+         top:72px;
+         left: 20px;
+    }
+    .card{
+        width: 95%;
+        margin-left: 10px;
+    }
+    .SearchBtn{
+      display: block;
+    }
+    .hideSearch{
+        display: none;
+    }
+}
+@media (max-width:320px) {
+      .tripform{
+        width: 80%;
+      }
+     .SearchBtn{
+      display: block;
+     }
+    .hideSearch{
+        display: none;
+     }
+}
+@media (max-width:319px) {
+    *{
+    display: none;
+    }
+}
+
+
